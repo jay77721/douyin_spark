@@ -1,0 +1,5 @@
+selenium>=4.10.0
+
+# 依赖说明：
+# selenium - 浏览器自动化控制
+# 安装命令：pip install -r requirements.txt

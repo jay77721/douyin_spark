@@ -1,0 +1,27 @@
+{
+  "accounts": [
+    {
+      "name": "Account1",
+      "user_data_dir": "",
+      "friends": [
+        "Friend1",
+        "Friend2",
+        "Friend3"
+      ]
+    },
+    {
+      "name": "Account2",
+      "user_data_dir": "/path/to/another/chrome/profile",
+      "friends": [
+        "Friend4",
+        "Friend5"
+      ]
+    }
+  ],
+  "headless": false,
+  "wait_login_timeout": 600,
+  "send_interval": 2,
+  "retry_attempts": 2,
+  "log_level": "INFO",
+  "enable_detailed_log": true
+}
