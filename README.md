@@ -325,7 +325,7 @@ douyin_spark_repo/
 ├── .chrome_data/            # Chrome 用户数据（自动生成）
 │   └── timestamp/           # 临时用户数据目录
 ├── README.md                # 项目说明文档
-├── LICENSE                  # MIT 开源协议
+├── LICENSE                  # MITNC-1.0 源码可用许可证
 └── .gitignore               # Git 忽略配置
 ```
 
@@ -417,7 +417,9 @@ grep -c "发送失败" logs/douyin_spark_*.log
 
 ## 📝 License
 
-MIT License - 详见 [LICENSE](LICENSE) 文件
+本项目有权授权的原创代码和文档采用 [MIT + NO CLAUDE License（MITNC-1.0）](./LICENSE)。本协议属于源码可用许可证；此前合法取得的许可证权利和第三方许可条款不受影响。
+
+此前授予的 MIT 许可权利不受影响。
 
 ---
 
